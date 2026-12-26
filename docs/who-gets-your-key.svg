@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" role="img" aria-labelledby="t d">
+<title id="t">Who gets your key</title>
+<desc id="d">Your agent reads a file with GITHUB_TOKEN in it. Through sealedkeys, the AI model gets a placeholder, api.github.com gets the real key, and any other website gets the placeholder.</desc>
+<rect width="880" height="330" rx="14" fill="#14181f"/>
+<text x="32" y="118" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#9aa6b6" text-anchor="start">Your agent reads a file</text>
+<rect x="32" y="134" width="222" height="76" rx="8" fill="#1e2530" stroke="#364152"/>
+<text x="48" y="160" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#9aa6b6" text-anchor="start">.env</text>
+<text x="48" y="188" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#e8ecf2" text-anchor="start">GITHUB_TOKEN=<tspan fill="#7ee2a8">ghp_x7…</tspan></text>
+<path d="M254 172H318" stroke="#5b6b82" stroke-width="2" fill="none"/>
+<rect x="318" y="146" width="124" height="52" rx="26" fill="#ffd479"/>
+<text x="380" y="178" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#14181f" text-anchor="middle">sealedkeys</text>
+<path d="M442 172C482 172 470 62 512 62" stroke="#ffd479" stroke-width="2" fill="none"/>
+<circle cx="514" cy="62" r="4" fill="#ffd479"/>
+<text x="532" y="42" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf2" text-anchor="start">The AI model</text>
+<text x="532" y="67" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ffd479" text-anchor="start">[hidden:GITHUB_TOKEN]</text>
+<text x="532" y="90" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa6b6" text-anchor="start">It works with this, without seeing the key</text>
+<path d="M442 172C482 172 470 172 512 172" stroke="#7ee2a8" stroke-width="2" fill="none"/>
+<circle cx="514" cy="172" r="4" fill="#7ee2a8"/>
+<text x="532" y="152" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf2" text-anchor="start">api.github.com</text>
+<text x="532" y="177" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#7ee2a8" text-anchor="start">ghp_x7…</text>
+<text x="532" y="200" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa6b6" text-anchor="start">The real key, because this is where it belongs</text>
+<path d="M442 172C482 172 470 282 512 282" stroke="#ffd479" stroke-width="2" fill="none"/>
+<circle cx="514" cy="282" r="4" fill="#ffd479"/>
+<text x="532" y="262" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf2" text-anchor="start">Any other website</text>
+<text x="532" y="287" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#ffd479" text-anchor="start">[hidden:GITHUB_TOKEN]</text>
+<text x="532" y="310" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa6b6" text-anchor="start">Even when a web page tricks the agent</text>
+</svg>

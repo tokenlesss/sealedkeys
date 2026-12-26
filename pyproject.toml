@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sealedkeys"
+version = "0.1.0"
+description = "Keep your AI agent from giving away your keys. Two lines: the model only sees placeholders, and each key only goes to the website it belongs to."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Tokenless" }]
+keywords = ["ai", "agents", "llm", "secrets", "api-keys", "security", "prompt-injection", "claude-code", "codex", "privacy", "beginner"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+  "Topic :: Security",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/tokenlesss/sealedkeys"
+Issues = "https://github.com/tokenlesss/sealedkeys/issues"
+Changelog = "https://github.com/tokenlesss/sealedkeys/blob/main/CHANGELOG.md"
+
+[project.scripts]
+sealedkeys = "sealedkeys.__main__:main"
+
+[dependency-groups]
+dev = ["pytest", "ruff", "httpx", "httpx2", "requests", "aiohttp", "websockets", "websocket-client", "anthropic", "openai", "google-genai", "boto3", "grpcio", "claude-agent-sdk", "ipykernel", "nbclient", "curl_cffi", "billiard", "multiprocess", "keyring", "hvac", "python-dotenv", "aiosmtplib", "azure-keyvault-secrets", "google-cloud-secret-manager"]
+
+[tool.uv]
+no-binary-package = ["claude-agent-sdk"]  # the built ones hold all of Claude Code, which the tests don't need
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sealedkeys"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/AGENTS.md", "/CHANGELOG.md", "/LICENSE"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+faulthandler_timeout = 100  # a test that hangs says where, and ends the run
+faulthandler_exit_on_timeout = true
+
+[tool.ruff]
+line-length = 180
+
+[tool.ruff.lint.per-file-ignores]
+"src/sealedkeys/_usage.py" = ["BLE001", "S110"]  # counting must never break the program, so it catches everything on purpose
+"tests/*" = ["S", "B", "PLR"]

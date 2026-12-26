@@ -1,0 +1,37 @@
+name: A key got through, or something was hidden by mistake
+description: Tell us what sealedkeys missed, with a made-up key
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never put a real key or password here. Everybody can read this page.**
+
+        Replace the letters and digits of the key with other ones first. Keep its length and how it begins, such as `ghp_`. If a real key got out, get a new one from that service before you go on here.
+  - type: textarea
+    id: text
+    attributes:
+      label: What held the key?
+      description: The line of the file, the command and its output, the web address or the error message, with the made-up key in it. If something was hidden by mistake, the text it was in.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did you see it?
+      placeholder: In Claude Code, in a request of the OpenAI package, in a log file, ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Your versions
+      description: What `sealedkeys --version` prints, and the version of the agent or package you use.
+      placeholder: sealedkeys 0.1.0, Python 3.13.2, Windows-11, Codex 0.180
+  - type: checkboxes
+    id: made-up
+    attributes:
+      label: One last look
+      options:
+        - label: There is no real key or password in this report.
+          required: true
