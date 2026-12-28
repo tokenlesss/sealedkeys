@@ -27,6 +27,10 @@ sealedkeys.start()
 
 Everything happens inside your own program, with no account and no extra packages.
 
+<video src="https://github.com/user-attachments/assets/13afd823-7e03-4430-a21e-53ab66cf64c2" controls width="720">
+  <a href="https://github.com/user-attachments/assets/13afd823-7e03-4430-a21e-53ab66cf64c2"><img src="https://raw.githubusercontent.com/tokenlesss/sealedkeys/main/docs/video.png" alt="Watch the video, 41 seconds: the AI model sees a placeholder, and only GitHub gets the real key." width="720"></a>
+</video>
+
 There are more ways to use it:
 
 | You want to | Type this |
